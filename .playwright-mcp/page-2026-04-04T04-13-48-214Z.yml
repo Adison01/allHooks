@@ -1,0 +1,35 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - heading "Header" [level=4] [ref=e5]
+    - 'heading "CounterValue: 0" [level=6] [ref=e6]'
+    - button "Increment" [ref=e7]
+    - paragraph [ref=e8]: "**************************************************"
+  - generic [ref=e9]:
+    - spinbutton [ref=e10]: "0"
+    - 'heading "Cube the number: 0" [level=6] [ref=e11]'
+    - button "Counter ++" [ref=e12]
+    - 'heading "Counter: 0" [level=6] [ref=e13]'
+  - generic [ref=e14]:
+    - spinbutton [ref=e15]: "0"
+    - 'heading "Cube the number: 0" [level=6] [ref=e16]'
+    - button "Counter ++" [ref=e17]
+    - 'heading "Counter: 0" [level=6] [ref=e18]'
+  - generic [ref=e19]:
+    - heading "Pokemons List" [level=1] [ref=e20]
+    - list [ref=e21]:
+      - paragraph [ref=e22]: Loading...
+  - generic [ref=e23]:
+    - textbox "Search items..." [ref=e24]
+    - list
+  - generic [ref=e25]:
+    - heading "UseIdExample" [level=5] [ref=e26]
+    - text: "Enter your name:"
+    - textbox "Enter your name:" [ref=e27]
+  - generic [ref=e28]: UseIntionEffectHook
+  - generic [ref=e29]:
+    - generic [ref=e30]: "Resize me:"
+    - paragraph [ref=e31]: "The box width is : 509px"
+  - generic [ref=e32]:
+    - textbox "Type something" [ref=e33]
+    - button "Focus Input" [ref=e34]
+    - button "Clear Input" [ref=e35]
